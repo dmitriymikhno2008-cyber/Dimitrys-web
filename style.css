@@ -1,0 +1,251 @@
+body {
+  background-image: url(https://images.pexels.com/photos/28428590/pexels-photo-28428590.jpeg); /* точное имя файла */
+  background-repeat: repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+h1 {
+  color: #ffffff;
+  text-align: center;
+}
+
+p {
+  color: #ffffff;
+  font-size: 18px;
+  text-align: center;
+}
+
+ul {
+  background: rgba(181, 181, 181, 0.782);
+  padding: 20px;
+  width: 300px;
+  margin: 20px auto;
+  list-style-type: square;
+}
+.contact {
+  background: #8a8a8a6e;
+  text-align: center;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border: 2px solids#ffffff;
+  border-radius: 10px;
+}
+
+.contact button {
+  background: #9f9fa083;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.contact button:hover {
+  background: #ffffff;
+}
+.about {
+  background: rgba(78, 78, 78, 0.778);
+  text-align: center;
+  padding: 20px;
+  margin: 20px auto;
+  width: 400px;
+  border-radius: 10px;
+  border: 2px solid #ffffff;
+}
+
+.about img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.about p {
+  font-size: 16px;
+}
+.contact {
+  background: #d5d4d4c7;
+  text-align: center;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+}
+
+.contact button {
+  background: #ffffff;
+  color: rgb(58, 58, 58);
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.contact button:hover {
+  background: #ffffff;
+}
+.services {
+  background: rgba(165, 165, 165, 0.484);
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.services h2 {
+  color: #6c6c6c;
+  margin-bottom: 10px;
+}
+
+.services ul {
+  list-style-type: square;
+  padding-left: 20px;
+  text-align: left;
+  color: black;
+}
+.services ul li {
+  list-style-type: none;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: black;
+}
+
+.services ul li .icon {
+  width: 32px;
+  height: 32px;
+  background: #6e6e6e; /* синий квадрат */
+  border-radius: 5px;   /* можно сделать закруглённым */
+  margin-right: 10px;
+}
+.services {
+  background: rgba(120, 120, 120, 0.37);
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: left; /* текст выравниваем слева для списка */
+}
+
+.services h2 {
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.services ul {
+  padding-left: 0;
+}
+
+.services ul li {
+  list-style-type: none; /* убираем стандартные маркеры */
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: black;
+}
+
+.services ul li .icon {
+  width: 32px;
+  height: 32px;
+  background: #000000cc; /* синий квадрат */
+  border-radius: 5px;   /* можно сделать закруглённым */
+  margin-right: 10px;   /* отступ между иконкой и текстом */
+}
+.btn {
+  display: inline-block;
+  background: #a2a2a282;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #ffffff;
+}
+.contact-page {
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-page h1 {
+    margin-bottom: 20px;
+}
+
+.contact-page p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.contact-form label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button.btn {
+    margin-top: 15px;
+}
+.contact-form {
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.btn {
+    margin-top: 15px;
+    background: #9c9c9c7b;
+    color: rgb(255, 255, 255);
+    padding: 12px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
